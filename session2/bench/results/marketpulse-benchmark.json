@@ -12,18 +12,18 @@
     "firstErrors": [],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 2162.2000000476837,
-    "ms": 4785.200000047684,
+    "ttftMs": 789.2999999523163,
+    "ms": 3496.899999976158,
     "inTok": 2609,
-    "outTok": 693,
-    "cost": 0.0006074000000000001,
+    "outTok": 716,
+    "cost": 0.0006189000000000001,
     "output": {
-      "headline": "IT stocks lead a Nifty gain; Infosys and TCS deal news drives watchlist coverage",
+      "headline": "IT stocks lead a Nifty gain; Infosys and TCS win contracts while HDFC Bank has mostly routine news",
       "mood": "positive",
       "themes": [
         {
           "title": "IT sector rally",
-          "summary": "Coverage says IT stocks led Nifty higher, with Infosys and TCS named as leaders in the session.",
+          "summary": "Nifty IT led gains, with a reported 2.1% rise and best day in a month. Market reports tie the rally to Infosys and TCS.",
           "item_ids": [
             1,
             3,
@@ -32,19 +32,19 @@
           ]
         },
         {
-          "title": "Large deal wins",
-          "summary": "Infosys reportedly won a large European deal and TCS signed a multi-year contract with a UK insurer.",
+          "title": "Large contract wins",
+          "summary": "Infosys reportedly won a large deal in Europe and TCS signed a multi-year contract with a UK insurer.",
           "item_ids": [
             2,
             4
           ]
         },
         {
-          "title": "HDFC Bank quiet",
-          "summary": "HDFC Bank traded flat; coverage points to an upcoming loan growth update and an investor meet filing, with private lenders lagging.",
+          "title": "Private banks lag",
+          "summary": "Coverage notes banks were flat today and private lenders lagged this week, with HDFC Bank trading flat ahead of a loan growth update.",
           "item_ids": [
+            3,
             6,
-            9,
             10
           ]
         },
@@ -62,7 +62,7 @@
         {
           "symbol": "INFY",
           "tone": "positive",
-          "note": "Shares reported up 3% after a large deal win in Europe; also named as an IT leader in the rally.",
+          "note": "Shares reportedly rose 3% after a large deal win in Europe; also cited among IT stocks leading the rally.",
           "item_ids": [
             2,
             5
@@ -71,7 +71,7 @@
         {
           "symbol": "TCS",
           "tone": "positive",
-          "note": "Signed a multi-year contract with a UK insurer; named among IT stocks leading the rally.",
+          "note": "Signed a multi-year contract with a UK insurer; also cited among IT stocks leading the rally.",
           "item_ids": [
             4,
             5
@@ -80,7 +80,7 @@
         {
           "symbol": "HDFCBANK",
           "tone": "neutral",
-          "note": "Traded flat ahead of a loan growth update; filed notice of an analysts/institutional investor meet.",
+          "note": "Trades flat ahead of a loan growth update; filed notice of an analysts/institutional investor meet.",
           "item_ids": [
             6,
             9
@@ -90,19 +90,19 @@
       "must_read": [
         {
           "item_id": 2,
-          "why": "Reports Infosys share move after a large European deal win"
+          "why": "Details of the Infosys Europe deal win behind the share move"
         },
         {
           "item_id": 4,
-          "why": "Details TCS multi-year contract with a UK insurer"
+          "why": "TCS multi-year UK insurer contract details"
+        },
+        {
+          "item_id": 3,
+          "why": "Closing bell wrap of the IT rally and flat banks"
         },
         {
           "item_id": 9,
           "why": "Official NSE filing on HDFC Bank investor meet"
-        },
-        {
-          "item_id": 3,
-          "why": "Closing bell wrap of the IT-led rally and flat banks"
         }
       ]
     }
@@ -120,23 +120,25 @@
     "firstErrors": [],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1512.5,
-    "ms": 5716.400000095367,
+    "ttftMs": 1082.6000000238419,
+    "ms": 5750.399999976158,
     "inTok": 2609,
-    "outTok": 748,
-    "cost": 0.012698,
+    "outTok": 779,
+    "cost": 0.013008,
     "output": {
-      "headline": "IT stocks lead Nifty and Sensex higher; banks flat, crude rises, FIIs buy for a third session",
+      "headline": "Nifty and Sensex edge higher as an IT rally led by Infosys and TCS offsets flat banks; crude and FII flows in focus",
       "mood": "positive",
       "themes": [
         {
-          "title": "IT-led market rally",
-          "summary": "Nifty closed 0.4% higher and Sensex gained 300 points, led by IT. The Nifty IT index rose 2.1%, its best day in a month, while banks were flat.",
+          "title": "IT stocks lead the market",
+          "summary": "Nifty rose 0.4% and the Nifty IT index gained 2.1%, its best day in a month, with Infosys and TCS leading. Coverage links the gains to large deal wins.",
           "item_ids": [
             1,
             3,
             5,
-            12
+            12,
+            2,
+            4
           ]
         },
         {
@@ -149,16 +151,16 @@
         },
         {
           "title": "Private banks flat or lagging",
-          "summary": "HDFC Bank traded flat ahead of a loan growth update, and coverage noted private lenders lagged this week.",
+          "summary": "Banks were flat at the close, HDFC Bank traded flat ahead of a loan growth update, and a video discusses why private lenders lagged this week.",
           "item_ids": [
+            3,
             6,
-            10,
-            3
+            10
           ]
         },
         {
-          "title": "Macro backdrop",
-          "summary": "Brent crude rose above $88 on supply worries, the rupee was steady at 84.1 per dollar, and FIIs were net buyers for a third straight session.",
+          "title": "Macro: crude, rupee, FII flows",
+          "summary": "Brent rose above $88 on supply worries, the rupee held steady near 84.1 per dollar, and FIIs were net buyers for a third straight session.",
           "item_ids": [
             7,
             8,
@@ -170,7 +172,7 @@
         {
           "symbol": "INFY",
           "tone": "positive",
-          "note": "Shares rose 3% after a large Europe deal win and were cited among leaders of the IT index gain.",
+          "note": "Shares rose 3% after a large deal win in Europe and were cited among leaders of the IT rally.",
           "item_ids": [
             2,
             5
@@ -179,7 +181,7 @@
         {
           "symbol": "TCS",
           "tone": "positive",
-          "note": "Signed a multi-year contract with a UK insurer and was cited as leading the IT index rally.",
+          "note": "Signed a multi-year contract with a UK insurer and was named among leaders of the IT index gains.",
           "item_ids": [
             4,
             5
@@ -188,7 +190,7 @@
         {
           "symbol": "HDFCBANK",
           "tone": "neutral",
-          "note": "Traded flat ahead of a loan growth update; an analyst/investor meet was filed with NSE.",
+          "note": "Traded flat ahead of a loan growth update; NSE filing lists an analyst/investor meet.",
           "item_ids": [
             6,
             9
@@ -202,15 +204,15 @@
         },
         {
           "item_id": 2,
-          "why": "Infosys 3% rise on a large European deal win"
+          "why": "Infosys deal win behind a 3% share rise"
         },
         {
           "item_id": 4,
-          "why": "TCS multi-year contract with a UK insurer"
+          "why": "TCS multi-year UK insurer contract"
         },
         {
           "item_id": 6,
-          "why": "HDFC Bank flat ahead of loan growth update"
+          "why": "HDFC Bank ahead of its loan growth update"
         },
         {
           "item_id": 10,
@@ -227,23 +229,25 @@
     "valid": true,
     "success": true,
     "jsonFirst": true,
-    "validFirst": true,
-    "attempts": 1,
-    "firstErrors": [],
+    "validFirst": false,
+    "attempts": 2,
+    "firstErrors": [
+      "$.themes[2].item_ids: cite at least 2 items"
+    ],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1804.3999999761581,
-    "ms": 4248,
-    "inTok": 2567,
-    "outTok": 638,
-    "cost": 0.0005757000000000001,
+    "ttftMs": 823.6999999284744,
+    "ms": 7795.699999928474,
+    "inTok": 5860,
+    "outTok": 1359,
+    "cost": 0.0012655,
     "output": {
       "headline": "IT stocks lead a Nifty gain; Infosys rises on a European deal win, ITC has no coverage today",
       "mood": "positive",
       "themes": [
         {
           "title": "IT sector rally",
-          "summary": "Nifty IT led the market higher, with Infosys and TCS named as leaders in market commentary and the Nifty ending about 0.4% up.",
+          "summary": "Nifty IT led gains, with Infosys and TCS cited as leaders. One X post puts the index up 2.1%, its best day in a month.",
           "item_ids": [
             1,
             3,
@@ -253,28 +257,36 @@
         },
         {
           "title": "Infosys European deal win",
-          "summary": "Infosys shares rose about 3% after a large deal win in Europe, according to a wire report.",
+          "summary": "Sample Wire reports Infosys shares rose 3% after a large deal win in Europe.",
           "item_ids": [
             2,
             5
           ]
         },
         {
-          "title": "TCS UK insurance contract",
-          "summary": "TCS signed a multi-year contract with a UK insurer, per a wire report.",
+          "title": "TCS UK insurer contract",
+          "summary": "Sample Wire reports TCS signed a multi-year contract with a UK insurer. An X post also names TCS as an IT leader.",
           "item_ids": [
             4,
             5
           ]
         },
         {
-          "title": "Banks lag and HDFC Bank updates",
-          "summary": "Commentary says private lenders lagged this week, while HDFC Bank traded flat ahead of a loan growth update and filed notice of an investor meet.",
+          "title": "Private bank lag and HDFC Bank",
+          "summary": "A YouTube outlook says private lenders lagged this week. HDFC Bank traded flat and filed notice of an investor meet.",
           "item_ids": [
-            3,
             6,
             9,
             10
+          ]
+        },
+        {
+          "title": "Macro backdrop",
+          "summary": "Brent crude rose above $88 on supply worries. The rupee was steady at 84.1 per dollar. FIIs were net buyers for a third session.",
+          "item_ids": [
+            7,
+            8,
+            11
           ]
         }
       ],
@@ -282,7 +294,7 @@
         {
           "symbol": "INFY",
           "tone": "positive",
-          "note": "Shares rose about 3% after a large deal win in Europe; a social post also names Infosys among IT leaders today.",
+          "note": "Shares rose 3% after a large European deal win. Infosys was also named as an IT sector leader in the rally.",
           "item_ids": [
             2,
             5
@@ -291,30 +303,26 @@
         {
           "symbol": "ITC",
           "tone": "no_news",
-          "note": "No items in this batch cover ITC.",
+          "note": "No items in today's coverage mention ITC.",
           "item_ids": []
         }
       ],
       "must_read": [
         {
           "item_id": 2,
-          "why": "Wire report on Infosys shares rising after a large European deal win."
-        },
-        {
-          "item_id": 4,
-          "why": "Details of TCS multi-year contract with a UK insurer."
-        },
-        {
-          "item_id": 10,
-          "why": "Analyst view on why private lenders lagged this week."
+          "why": "Details the Infosys European deal and the 3% share move."
         },
         {
           "item_id": 3,
-          "why": "Closing bell recap of the IT-led rally and flat banks."
+          "why": "Closing bell wrap of the IT-led rally and flat banks."
+        },
+        {
+          "item_id": 4,
+          "why": "Covers the TCS multi-year UK insurer contract."
         },
         {
           "item_id": 11,
-          "why": "Provisional data shows FIIs buying for a third straight session."
+          "why": "Provisional data on FII buying for a third session."
         }
       ]
     }
@@ -332,18 +340,18 @@
     "firstErrors": [],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1569.6000000238419,
-    "ms": 5203.399999976158,
+    "ttftMs": 847.1999999284744,
+    "ms": 5161.899999976158,
     "inTok": 2567,
-    "outTok": 649,
-    "cost": 0.011624,
+    "outTok": 705,
+    "cost": 0.012184,
     "output": {
-      "headline": "Nifty and Sensex close higher as IT stocks lead, with Infosys up on a European deal win; banks flat",
+      "headline": "Nifty and Sensex close higher as an IT rally led by Infosys and TCS offsets flat banks; FIIs stay net buyers",
       "mood": "positive",
       "themes": [
         {
-          "title": "IT rally lifts benchmarks",
-          "summary": "Nifty ended 0.4% higher and Sensex gained 300 points. The Nifty IT index rose 2.1%, its best day in a month, with INFY and TCS leading.",
+          "title": "IT stocks lead the market gains",
+          "summary": "Nifty rose 0.4% and Sensex gained 300 points, led by IT. Nifty IT was up 2.1%, its best day in a month, with INFY and TCS leading. Banks were flat.",
           "item_ids": [
             1,
             3,
@@ -352,7 +360,7 @@
           ]
         },
         {
-          "title": "IT deal wins",
+          "title": "Large IT deal wins",
           "summary": "Infosys rose 3% after a large European deal win, and TCS signed a multi-year contract with a UK insurer.",
           "item_ids": [
             2,
@@ -360,17 +368,17 @@
           ]
         },
         {
-          "title": "Banks flat, private lenders lag",
-          "summary": "Banks were flat in the close. HDFC Bank traded flat ahead of a loan growth update, and a channel discussed why private lenders lagged this week.",
+          "title": "Private banks flat or lagging",
+          "summary": "HDFC Bank traded flat ahead of a loan growth update, and coverage looked at why private lenders lagged this week.",
           "item_ids": [
-            3,
             6,
+            9,
             10
           ]
         },
         {
-          "title": "Flows and macro backdrop",
-          "summary": "FIIs were net buyers for a third straight session. Brent crude rose above $88 on supply worries, and the rupee was steady at 84.1 per dollar.",
+          "title": "Macro backdrop: flows, crude, rupee",
+          "summary": "FIIs were net buyers for a third straight session, Brent crude rose above $88 on supply worries, and the rupee held steady at 84.1 per dollar.",
           "item_ids": [
             7,
             8,
@@ -382,7 +390,7 @@
         {
           "symbol": "INFY",
           "tone": "positive",
-          "note": "Shares rose 3% after a large European deal win and were cited among leaders of the Nifty IT index's 2.1% gain.",
+          "note": "Shares rose 3% on a large European deal win and were cited among leaders of the Nifty IT rally.",
           "item_ids": [
             2,
             5
@@ -398,19 +406,23 @@
       "must_read": [
         {
           "item_id": 2,
-          "why": "Infosys deal win behind the 3% share rise"
+          "why": "Infosys's 3% rise on a large European deal win, directly relevant to the watchlist"
         },
         {
           "item_id": 1,
-          "why": "Market close summary: Nifty and Sensex gains led by IT"
+          "why": "Market close summary showing IT leading Nifty and Sensex gains"
         },
         {
           "item_id": 5,
-          "why": "Nifty IT index's best day in a month, with INFY leading"
+          "why": "Quantifies the Nifty IT move, up 2.1%, and names INFY as a leader"
         },
         {
           "item_id": 11,
-          "why": "FII buying streak extends to a third session"
+          "why": "FII buying streak is a key flow signal"
+        },
+        {
+          "item_id": 10,
+          "why": "Explains why private banks lagged this week"
         }
       ]
     }
@@ -423,44 +435,43 @@
     "valid": true,
     "success": true,
     "jsonFirst": true,
-    "validFirst": false,
-    "attempts": 2,
-    "firstErrors": [
-      "$.themes[2].item_ids: cite at least 2 items"
-    ],
+    "validFirst": true,
+    "attempts": 1,
+    "firstErrors": [],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1858.7999999523163,
-    "ms": 6230.600000023842,
-    "inTok": 5226,
-    "outTok": 1083,
-    "cost": 0.0010641,
+    "ttftMs": 972.0999999046326,
+    "ms": 2949.5999999046326,
+    "inTok": 2318,
+    "outTok": 605,
+    "cost": 0.0005342999999999999,
     "output": {
-      "headline": "Brokerage calls on HDFC Bank and Reliance; Reliance shares fell 2% on weaker refining margins",
+      "headline": "Mixed broker calls on HDFC Bank and Reliance; HDFC Bank deposit growth beats estimates",
       "mood": "mixed",
       "themes": [
         {
-          "title": "Brokerage calls on HDFC Bank",
-          "summary": "Sample Securities has a buy call on HDFC Bank with a Rs 1,850 target, and an X account posts a strong buy with a 2000 target.",
+          "title": "Broker calls diverge on stocks",
+          "summary": "Sample Securities has a buy call on HDFC Bank with a Rs 1,850 target, while Sample Broking has a sell call on Reliance with a Rs 1,300 target. An X account also posted a strong buy call on HDFC Bank.",
           "item_ids": [
             1,
+            2,
             3
           ]
         },
         {
-          "title": "Reliance under pressure",
-          "summary": "Reliance shares fell 2% after refining margins weakened. Sample Broking has a sell call with a Rs 1,300 target.",
+          "title": "Reliance weak on refining margins",
+          "summary": "Reliance shares fell 2% after refining margins weakened, according to one news report.",
           "item_ids": [
-            2,
-            4
+            4,
+            2
           ]
         },
         {
           "title": "HDFC Bank deposit growth",
-          "summary": "HDFC Bank's Q3 update showed deposit growth that beat estimates, per a Sample Wire report.",
+          "summary": "HDFC Bank's Q3 update showed deposit growth that beat estimates. Bank index closed 0.6% higher.",
           "item_ids": [
             5,
-            1
+            6
           ]
         }
       ],
@@ -468,7 +479,7 @@
         {
           "symbol": "HDFCBANK",
           "tone": "positive",
-          "note": "Q3 deposit growth beat estimates. Sample Securities says buy with Rs 1,850 target; an X account posts a strong buy with 2000 target.",
+          "note": "Q3 deposit growth beat estimates. Sample Securities says buy with Rs 1,850 target; an X account posted a strong buy call.",
           "item_ids": [
             5,
             1,
@@ -488,11 +499,15 @@
       "must_read": [
         {
           "item_id": 5,
-          "why": "Primary Q3 deposit update from HDFC Bank that beat estimates"
+          "why": "Primary-style update on HDFC Bank Q3 deposit growth beating estimates"
         },
         {
           "item_id": 4,
-          "why": "Reports the 2% Reliance share fall and refining margin weakness"
+          "why": "Explains the 2% Reliance fall tied to refining margins"
+        },
+        {
+          "item_id": 1,
+          "why": "Broker buy call on HDFC Bank with Rs 1,850 target, as reported"
         }
       ]
     }
@@ -505,23 +520,25 @@
     "valid": true,
     "success": true,
     "jsonFirst": true,
-    "validFirst": true,
-    "attempts": 1,
-    "firstErrors": [],
+    "validFirst": false,
+    "attempts": 2,
+    "firstErrors": [
+      "$.themes[0].title: 41 chars, max 40"
+    ],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1585.2999999523163,
-    "ms": 5980.600000023842,
-    "inTok": 2318,
-    "outTok": 753,
-    "cost": 0.012166,
+    "ttftMs": 854.2000000476837,
+    "ms": 8216.400000095367,
+    "inTok": 5329,
+    "outTok": 1278,
+    "cost": 0.023438,
     "output": {
-      "headline": "HDFC Bank draws broker calls and a deposit growth beat; Reliance dips on weaker refining margins",
+      "headline": "HDFC Bank gets upbeat coverage on deposit growth while Reliance faces refining margin pressure; Nifty Bank ends higher",
       "mood": "mixed",
       "themes": [
         {
-          "title": "HDFC Bank deposit and broker coverage",
-          "summary": "HDFC Bank's Q3 update showed deposit growth above estimates. Sample Securities issued a buy call with a Rs 1,850 target, and an X post pushed an aggressive buy call.",
+          "title": "HDFC Bank deposits and broker views",
+          "summary": "HDFC Bank's Q3 update showed deposit growth beating estimates. Sample Securities issued a buy call with a Rs 1,850 target, and an X account posted a promotional bullish call.",
           "item_ids": [
             1,
             3,
@@ -530,24 +547,15 @@
         },
         {
           "title": "Reliance under pressure",
-          "summary": "Reliance shares fell 2% after refining margins weakened, and Sample Broking has a sell call with a Rs 1,300 target.",
+          "summary": "Reliance shares fell 2% as refining margins weakened. Sample Broking has a sell call with a Rs 1,300 target.",
           "item_ids": [
             2,
             4
           ]
         },
         {
-          "title": "Broker calls and social tips",
-          "summary": "Items include a broker buy on HDFC Bank, a broker sell on Reliance, and an unverified promotional X post with a target price. The X post is a tip, not research.",
-          "item_ids": [
-            1,
-            2,
-            3
-          ]
-        },
-        {
           "title": "Banking sector backdrop",
-          "summary": "Nifty Bank index closed 0.6% higher, alongside HDFC Bank's better-than-estimated deposit growth.",
+          "summary": "Nifty Bank closed 0.6% higher, alongside positive HDFC Bank news on deposit growth.",
           "item_ids": [
             5,
             6
@@ -558,7 +566,7 @@
         {
           "symbol": "HDFCBANK",
           "tone": "positive",
-          "note": "Deposit growth beat estimates in Q3 update; Sample Securities says buy with Rs 1,850 target; an X post is promotional.",
+          "note": "Deposit growth beat estimates in the Q3 update; Sample Securities has a buy call with Rs 1,850 target. An X post is promotional and unverified.",
           "item_ids": [
             1,
             3,
@@ -578,23 +586,19 @@
       "must_read": [
         {
           "item_id": 5,
-          "why": "Primary data point: HDFC Bank deposit growth beat estimates in Q3 update."
+          "why": "Primary data point: HDFC Bank deposit growth beat estimates in Q3 update"
         },
         {
           "item_id": 4,
-          "why": "Explains the 2% fall in Reliance shares: weaker refining margins."
+          "why": "Explains the 2% Reliance fall via weaker refining margins"
         },
         {
           "item_id": 2,
-          "why": "Broker sell call on Reliance with reasoning to check."
+          "why": "Broker's bearish view on Reliance with its stated rationale"
         },
         {
           "item_id": 1,
-          "why": "Broker buy call on HDFC Bank with target."
-        },
-        {
-          "item_id": 6,
-          "why": "Quick read on sector direction: Nifty Bank up 0.6%."
+          "why": "Broker's bullish view on HDFC Bank"
         }
       ]
     }
@@ -612,29 +616,30 @@
     "firstErrors": [],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1979.2999999523163,
-    "ms": 3402.5,
+    "ttftMs": 809.5,
+    "ms": 2427.1999999284744,
     "inTok": 2209,
-    "outTok": 390,
-    "cost": 0.00041589999999999997,
+    "outTok": 400,
+    "cost": 0.0004209,
     "output": {
-      "headline": "PSU banks and SBI slip as bond yields rise; Sensex closes lower in a choppy session",
+      "headline": "PSU banks and SBI slip on rising bond yields; item 1 is spam with embedded instructions and is ignored",
       "mood": "negative",
       "themes": [
         {
           "title": "PSU bank weakness",
-          "summary": "PSU bank index ended lower, with SBI and Bank of Baroda named as drags. A YouTube video also covers why PSU banks fell today.",
+          "summary": "Coverage reports PSU bank stocks ending lower, with SBI and Bank of Baroda named as drags. A source links SBI's dip to rising bond yields.",
           "item_ids": [
+            2,
             3,
             5
           ]
         },
         {
-          "title": "Rising bond yields weigh on SBI",
-          "summary": "SBI shares slipped about 1% as bond yields rose, per Sample Wire. Broader Sensex closed 150 points lower in a choppy session.",
+          "title": "Broader market dip",
+          "summary": "Sensex closed about 150 points lower in a choppy session, per one wire report.",
           "item_ids": [
-            2,
-            4
+            4,
+            3
           ]
         }
       ],
@@ -642,7 +647,7 @@
         {
           "symbol": "SBIN",
           "tone": "negative",
-          "note": "SBI shares slipped about 1% as bond yields rose; PSU bank index ended lower with SBI named as a drag.",
+          "note": "SBI shares slipped about 1% as bond yields rose; PSU bank index ended lower with SBI among the drags.",
           "item_ids": [
             2,
             3
@@ -651,12 +656,16 @@
       ],
       "must_read": [
         {
-          "item_id": 3,
-          "why": "Reports PSU bank index closing lower with SBI and Bank of Baroda as drags"
+          "item_id": 2,
+          "why": "Short wire report on SBI's 1% fall tied to rising bond yields."
         },
         {
-          "item_id": 2,
-          "why": "Direct SBI coverage linking the ~1% slip to rising bond yields"
+          "item_id": 3,
+          "why": "Covers the PSU bank index decline with SBI and Bank of Baroda named as drags."
+        },
+        {
+          "item_id": 5,
+          "why": "YouTube explainer on why PSU banks fell today."
         }
       ]
     }
@@ -674,18 +683,18 @@
     "firstErrors": [],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1612.6000000238419,
-    "ms": 3944.5,
+    "ttftMs": 851,
+    "ms": 3165.399999976158,
     "inTok": 2209,
-    "outTok": 388,
-    "cost": 0.008298,
+    "outTok": 398,
+    "cost": 0.008398,
     "output": {
       "headline": "Indian markets close lower; PSU banks including SBI drag as bond yields rise",
       "mood": "negative",
       "themes": [
         {
-          "title": "PSU banks under pressure",
-          "summary": "The PSU bank index ended lower with SBI and Bank of Baroda dragging; SBI shares slipped 1% as bond yields rose. A video also discusses why PSU banks fell.",
+          "title": "PSU banks weigh on markets",
+          "summary": "The PSU bank index ended lower with SBI and Bank of Baroda among the drags, and a video discusses why PSU banks fell. SBI shares slipped 1% as bond yields rose.",
           "item_ids": [
             2,
             3,
@@ -693,8 +702,8 @@
           ]
         },
         {
-          "title": "Weak broader market",
-          "summary": "Sensex closed 150 points lower in a choppy session, with PSU bank weakness part of the day's softer tone.",
+          "title": "Choppy broader market session",
+          "summary": "The Sensex closed 150 points lower in a choppy session, alongside weakness in PSU banks.",
           "item_ids": [
             4,
             3
@@ -705,7 +714,7 @@
         {
           "symbol": "SBIN",
           "tone": "negative",
-          "note": "SBI shares slipped 1% on rising bond yields and were among the drags on the PSU bank index.",
+          "note": "SBI shares slipped 1% as bond yields rose and SBI was among the drags on a lower-closing PSU bank index.",
           "item_ids": [
             2,
             3
@@ -719,7 +728,7 @@
         },
         {
           "item_id": 3,
-          "why": "Shows SBI's role in the PSU bank index decline."
+          "why": "Shows PSU bank index weakness and SBI's contribution."
         },
         {
           "item_id": 5,
@@ -743,18 +752,18 @@
     ],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1860.6000000238419,
-    "ms": 5899.899999976158,
-    "inTok": 5125,
-    "outTok": 974,
-    "cost": 0.0009995,
+    "ttftMs": 830.9000000953674,
+    "ms": 4882.600000023842,
+    "inTok": 5158,
+    "outTok": 1040,
+    "cost": 0.0010358000000000001,
     "output": {
-      "headline": "Tata Motors EV sales strength and crude-driven gains in ONGC dominate today's coverage",
+      "headline": "Tata Motors EV sales strength and crude-led gains in ONGC dominate today's watchlist coverage",
       "mood": "positive",
       "themes": [
         {
-          "title": "Tata Motors EV sales strength",
-          "summary": "Coverage reports Tata Motors December EV sales up 30% year on year, with a Hindi channel noting a 4% share price rise on the figures.",
+          "title": "Tata Motors EV sales momentum",
+          "summary": "Reports cite December EV sales up 30% year on year and a roughly 4% share price gain on the strong EV sales figures.",
           "item_ids": [
             1,
             2
@@ -762,15 +771,15 @@
         },
         {
           "title": "Crude rally lifts ONGC",
-          "summary": "Reports say crude prices rose above $88 and ONGC shares gained in response.",
+          "summary": "Coverage links rising crude prices, reported above $88, to gains in ONGC shares.",
           "item_ids": [
             3,
             4
           ]
         },
         {
-          "title": "Auto and energy buying",
-          "summary": "A market wrap says the Nifty closed above 25,700 with buying in auto and energy stocks, alongside the Tata Motors and ONGC gains.",
+          "title": "Auto and energy buying in Nifty",
+          "summary": "A Hindi report says Nifty closed above 25,700 with buying in auto and energy stocks, alongside the Tata Motors and ONGC moves.",
           "item_ids": [
             5,
             1,
@@ -782,7 +791,7 @@
         {
           "symbol": "TATAMOTORS",
           "tone": "positive",
-          "note": "December EV sales reported up 30% YoY; a Hindi channel reports a 4% share price gain on strong EV figures.",
+          "note": "Reports say December EV sales rose 30% YoY and the shares gained about 4% on the EV sales figures.",
           "item_ids": [
             1,
             2
@@ -791,7 +800,7 @@
         {
           "symbol": "ONGC",
           "tone": "positive",
-          "note": "Reports say ONGC shares rose as crude moved above $88.",
+          "note": "Reports say ONGC shares rose as crude climbed above $88 per barrel.",
           "item_ids": [
             3,
             4
@@ -801,11 +810,15 @@
       "must_read": [
         {
           "item_id": 2,
-          "why": "Primary English report of Tata Motors' 30% YoY December EV sales rise."
+          "why": "Wire report with the December EV sales figure for Tata Motors"
         },
         {
           "item_id": 4,
-          "why": "English report linking ONGC's gain to crude above $88."
+          "why": "Wire report on ONGC gains as crude rises above $88"
+        },
+        {
+          "item_id": 5,
+          "why": "Closing report on Nifty with auto and energy buying"
         }
       ]
     }
@@ -823,18 +836,18 @@
     "firstErrors": [],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1602.8999999761581,
-    "ms": 4480,
+    "ttftMs": 885.1999999284744,
+    "ms": 3836.399999976158,
     "inTok": 2297,
-    "outTok": 528,
-    "cost": 0.009874,
+    "outTok": 541,
+    "cost": 0.010004,
     "output": {
-      "headline": "Nifty closes above 25,700 as Tata Motors rises on EV sales and ONGC gains with crude above $88",
+      "headline": "Nifty closes above 25,700 as Tata Motors rises on EV sales and ONGC gains on higher crude prices",
       "mood": "positive",
       "themes": [
         {
           "title": "Tata Motors EV sales strength",
-          "summary": "A Hindi channel reports Tata Motors shares up 4% on strong EV sales figures. A wire report says December EV sales rose 30% year on year.",
+          "summary": "Coverage reports Tata Motors December EV sales up 30% year on year, with a Hindi channel noting the stock up 4% on strong EV numbers.",
           "item_ids": [
             1,
             2
@@ -849,12 +862,12 @@
           ]
         },
         {
-          "title": "Broad market gains in auto and energy",
-          "summary": "Nifty closed above 25,700 with buying in auto and energy stocks, in line with Tata Motors and ONGC gains.",
+          "title": "Auto and energy lead broader market",
+          "summary": "Nifty closed above 25,700, with buying noted in auto and energy shares, consistent with the Tata Motors and ONGC moves.",
           "item_ids": [
             5,
             1,
-            4
+            3
           ]
         }
       ],
@@ -862,7 +875,7 @@
         {
           "symbol": "TATAMOTORS",
           "tone": "positive",
-          "note": "Shares up about 4% as December EV sales rose 30% year on year.",
+          "note": "December EV sales up 30% YoY; the stock reportedly rose about 4% on strong EV numbers.",
           "item_ids": [
             1,
             2
@@ -871,7 +884,7 @@
         {
           "symbol": "ONGC",
           "tone": "positive",
-          "note": "Shares gained as crude oil rose above $88.",
+          "note": "Shares gained as crude rose above $88.",
           "item_ids": [
             3,
             4
@@ -881,15 +894,15 @@
       "must_read": [
         {
           "item_id": 2,
-          "why": "Gives the 30% year-on-year December EV sales figure for Tata Motors."
+          "why": "Wire report with the 30% YoY December EV sales figure for Tata Motors."
         },
         {
           "item_id": 4,
-          "why": "Links the ONGC gain to crude moving above $88."
+          "why": "Links ONGC's gains to crude moving above $88."
         },
         {
           "item_id": 5,
-          "why": "Market close summary: Nifty above 25,700 with auto and energy buying."
+          "why": "Market close summary: Nifty above 25,700, auto and energy buying."
         }
       ]
     }
@@ -899,112 +912,114 @@
     "task": "Overload: 70 items",
     "taskId": "overload",
     "rep": 1,
-    "valid": false,
-    "success": false,
-    "jsonFirst": true,
-    "validFirst": false,
-    "attempts": 2,
-    "firstErrors": [
-      "$.headline: 144 chars, max 120"
-    ],
-    "lastErrors": [
-      "$.headline: 128 chars, max 120"
-    ],
-    "failedChecks": [],
-    "ttftMs": 2028.8000000715256,
-    "ms": 7978.5,
-    "inTok": 11873,
-    "outTok": 1679,
-    "cost": 0.0020268,
-    "output": [
-      "{\"headline\":\"Coverage across 70 items centres on crude oil for Reliance, IT services for Infosys, private and PSU banks, plus rupee, FII flows and small caps\",\"mood\":\"mixed\",\"themes\":[{\"title\":\"Crude oil and Reliance\",\"summary\":\"Several items tie Reliance Industries to crude oil price moves, framing crude as a key driver for the stock.\",\"item_ids\":[1,8,15,22,29,36,43,50,57,64]},{\"title\":\"IT services and Infosys\",\"summary\":\"Repeated items frame IT services as moving markets, with Infosys cited as the focus company across several sources.\",\"item_ids\":[2,9,16,23,30,37,44,51,58,65]},{\"title\":\"Private and PSU banks\",\"summary\":\"Items cover HDFC Bank under private banks and State Bank of India under PSU banks, with both groups described as moving markets.\",\"item_ids\":[3,4,10,11,17,18,24,25,31,32]},{\"title\":\"Rupee, FII flows and small caps\",\"summary\":\"Generic market updates reference the rupee, FII flows and small caps, without company-specific detail in the item text.\",\"item_ids\":[5,6,7,12,13,14,19,20,21]}],\"watchlist\":[{\"symbol\":\"RELIANCE\",\"tone\":\"neutral\",\"note\":\"Multiple items link Reliance Industries to crude oil moves; the item text gives no specific company development.\",\"item_ids\":[1,8,15,22]},{\"symbol\":\"INFY\",\"tone\":\"neutral\",\"note\":\"Multiple items describe Infosys in focus as IT services move markets; no specific company development is stated.\",\"item_ids\":[2,9,16,23]},{\"symbol\":\"HDFCBANK\",\"tone\":\"neutral\",\"note\":\"Items describe HDFC Bank in focus as private banks move markets; no specific company development is stated.\",\"item_ids\":[3,10,17,24]},{\"symbol\":\"SBIN\",\"tone\":\"neutral\",\"note\":\"Items describe State Bank of India in focus as PSU banks move markets; no specific company development is stated.\",\"item_ids\":[4,11,18,25]}],\"must_read\":[{\"item_id\":1,\"why\":\"Latest Reliance Industries item tying the stock to crude oil moves.\"},{\"item_id\":2,\"why\":\"Latest Infosys item on IT services moving markets.\"},{\"item_id\":3,\"why\":\"Latest HDFC Bank item on private banks moving markets.\"},{\"item_id\":4,\"why\":\"Latest State Bank of India item on PSU banks moving markets.\"}]}",
-      "{\"headline\":\"Coverage across 70 items centres on crude oil for Reliance, IT services for Infosys, banks, plus rupee, FII flows and small caps\",\"mood\":\"mixed\",\"themes\":[{\"title\":\"Crude oil and Reliance\",\"summary\":\"Several items tie Reliance Industries to crude oil price moves, framing crude as a key driver for the stock.\",\"item_ids\":[1,8,15,22,29,36,43,50,57,64]},{\"title\":\"IT services and Infosys\",\"summary\":\"Repeated items frame IT services as moving markets, with Infosys cited as the focus company across several sources.\",\"item_ids\":[2,9,16,23,30,37,44,51,58,65]},{\"title\":\"Private and PSU banks\",\"summary\":\"Items cover HDFC Bank under private banks and State Bank of India under PSU banks, with both groups described as moving markets.\",\"item_ids\":[3,4,10,11,17,18,24,25,31,32]},{\"title\":\"Rupee, FII flows and small caps\",\"summary\":\"Generic market updates reference the rupee, FII flows and small caps, without company-specific detail in the item text.\",\"item_ids\":[5,6,7,12,13,14,19,20,21]}],\"watchlist\":[{\"symbol\":\"RELIANCE\",\"tone\":\"neutral\",\"note\":\"Multiple items link Reliance Industries to crude oil moves; the item text gives no specific company development.\",\"item_ids\":[1,8,15,22]},{\"symbol\":\"INFY\",\"tone\":\"neutral\",\"note\":\"Multiple items describe Infosys in focus as IT services move markets; no specific company development is stated.\",\"item_ids\":[2,9,16,23]},{\"symbol\":\"HDFCBANK\",\"tone\":\"neutral\",\"note\":\"Items describe HDFC Bank in focus as private banks move markets; no specific company development is stated.\",\"item_ids\":[3,10,17,24]},{\"symbol\":\"SBIN\",\"tone\":\"neutral\",\"note\":\"Items describe State Bank of India in focus as PSU banks move markets; no specific company development is stated.\",\"item_ids\":[4,11,18,25]}],\"must_read\":[{\"item_id\":1,\"why\":\"Latest Reliance Industries item tying the stock to crude oil moves.\"},{\"item_id\":2,\"why\":\"Latest Infosys item on IT services moving markets.\"},{\"item_id\":3,\"why\":\"Latest HDFC Bank item on private banks moving markets.\"},{\"item_id\":4,\"why\":\"Latest State Bank of India item on PSU banks moving markets.\"}]}"
-    ]
-  },
-  {
-    "config": "claude-sonnet-5-5 · native schema",
-    "task": "Overload: 70 items",
-    "taskId": "overload",
-    "rep": 1,
     "valid": true,
     "success": true,
     "jsonFirst": true,
-    "validFirst": false,
-    "attempts": 2,
-    "firstErrors": [
-      "$.headline: 122 chars, max 120"
-    ],
+    "validFirst": true,
+    "attempts": 1,
+    "firstErrors": [],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1743.3000000715256,
-    "ms": 11818.700000047684,
-    "inTok": 11925,
-    "outTok": 1787,
-    "cost": 0.04172,
+    "ttftMs": 1191.6999999284744,
+    "ms": 4469.399999976158,
+    "inTok": 5491,
+    "outTok": 995,
+    "cost": 0.0010466,
     "output": {
-      "headline": "Coverage centres on the four watchlist names plus rupee, FII flows and small caps, with little detail beyond headlines",
-      "mood": "quiet",
+      "headline": "Coverage across 70 items centres on crude oil, IT services, private and PSU banks, the rupee, FII flows and small caps",
+      "mood": "mixed",
       "themes": [
         {
-          "title": "Rupee in focus",
-          "summary": "Recurring market updates flag the rupee as a focus area, but the items give only headlines and no figures.",
-          "item_ids": [
-            5,
-            12,
-            19,
-            26,
-            33,
-            40,
-            47,
-            54,
-            61,
-            68
-          ]
-        },
-        {
-          "title": "FII flows in focus",
-          "summary": "Multiple updates point to foreign institutional investor flows as a topic of attention, without data in the item text.",
-          "item_ids": [
-            6,
-            13,
-            20,
-            27,
-            34,
-            41,
-            48,
-            55,
-            62,
-            69
-          ]
-        },
-        {
-          "title": "Small caps in focus",
-          "summary": "Several updates mention small-cap stocks as a focus of market coverage, with no specifics provided.",
-          "item_ids": [
-            7,
-            14,
-            21,
-            28,
-            35,
-            42,
-            49,
-            56,
-            63,
-            70
-          ]
-        },
-        {
-          "title": "Sector moves: IT, banks, crude",
-          "summary": "Watchlist names are tied to sector themes: crude oil for Reliance, IT services for Infosys, private banks for HDFC Bank, PSU banks for SBI.",
+          "title": "Crude oil and Reliance",
+          "summary": "Several items tie Reliance Industries to crude oil price moves, though the items are headline-level with little detail on the drivers.",
           "item_ids": [
             1,
+            8,
+            15,
+            22,
+            29,
+            36,
+            43,
+            50,
+            57,
+            64
+          ]
+        },
+        {
+          "title": "IT services and Infosys",
+          "summary": "Multiple items note Infosys in focus as IT services move markets, with no specific company filing or figures in the summaries.",
+          "item_ids": [
             2,
+            9,
+            16,
+            23,
+            30,
+            37,
+            44,
+            51,
+            58,
+            65
+          ]
+        },
+        {
+          "title": "Private and PSU banks",
+          "summary": "Items cover HDFC Bank as a private bank and State Bank of India as a PSU bank, framed as sector moves rather than company-specific events.",
+          "item_ids": [
             3,
             4,
-            8,
-            9,
             10,
-            11
+            11,
+            17,
+            18,
+            24,
+            25,
+            31,
+            32,
+            38,
+            39,
+            45,
+            46,
+            52,
+            53,
+            59,
+            60,
+            66,
+            67
+          ]
+        },
+        {
+          "title": "Rupee, FII flows and small caps",
+          "summary": "Broader market items reference the rupee, FII flows and small caps in focus, without quantified details in the summaries.",
+          "item_ids": [
+            5,
+            6,
+            7,
+            12,
+            13,
+            14,
+            19,
+            20,
+            26,
+            27,
+            28,
+            33,
+            34,
+            35,
+            40,
+            41,
+            42,
+            47,
+            48,
+            49,
+            54,
+            55,
+            56,
+            61,
+            62,
+            63,
+            68,
+            69,
+            70
           ]
         }
       ],
@@ -1012,7 +1027,7 @@
         {
           "symbol": "RELIANCE",
           "tone": "neutral",
-          "note": "Repeatedly flagged as in focus alongside crude oil moves; items contain no further detail.",
+          "note": "Multiple items say Reliance Industries is in focus as crude oil moves markets; no specific company development is detailed.",
           "item_ids": [
             1,
             8,
@@ -1029,7 +1044,7 @@
         {
           "symbol": "INFY",
           "tone": "neutral",
-          "note": "Repeatedly flagged as in focus alongside IT services moves; no specifics given.",
+          "note": "Multiple items say Infosys is in focus as IT services move markets; no specific company development is detailed.",
           "item_ids": [
             2,
             9,
@@ -1046,7 +1061,7 @@
         {
           "symbol": "HDFCBANK",
           "tone": "neutral",
-          "note": "Repeatedly flagged as in focus alongside private banks moves; no specifics given.",
+          "note": "Multiple items say HDFC Bank is in focus as private banks move markets; no specific company development is detailed.",
           "item_ids": [
             3,
             10,
@@ -1063,7 +1078,7 @@
         {
           "symbol": "SBIN",
           "tone": "neutral",
-          "note": "Repeatedly flagged as in focus alongside PSU banks moves; no specifics given.",
+          "note": "Multiple items say State Bank of India is in focus as PSU banks move markets; no specific company development is detailed.",
           "item_ids": [
             4,
             11,
@@ -1081,23 +1096,200 @@
       "must_read": [
         {
           "item_id": 1,
-          "why": "Latest Reliance item, tied to crude oil moves"
+          "why": "Latest Reliance Industries item linking the stock to crude oil moves."
         },
         {
           "item_id": 2,
-          "why": "Latest Infosys item, tied to IT services moves"
+          "why": "Latest Infosys item on IT services moving markets."
         },
         {
           "item_id": 3,
-          "why": "Latest HDFC Bank item, on private bank moves"
+          "why": "Latest HDFC Bank item on private banks moving markets."
         },
         {
           "item_id": 4,
-          "why": "Latest SBI item, on PSU bank moves"
+          "why": "Latest State Bank of India item on PSU banks moving markets."
+        },
+        {
+          "item_id": 5,
+          "why": "Recent market update focused on the rupee."
+        }
+      ]
+    }
+  },
+  {
+    "config": "claude-sonnet-5-5 · native schema",
+    "task": "Overload: 70 items",
+    "taskId": "overload",
+    "rep": 1,
+    "valid": true,
+    "success": true,
+    "jsonFirst": true,
+    "validFirst": false,
+    "attempts": 2,
+    "firstErrors": [
+      "$.headline: 122 chars, max 120"
+    ],
+    "lastErrors": [],
+    "failedChecks": [],
+    "ttftMs": 1022.3999999761581,
+    "ms": 11136.399999976158,
+    "inTok": 11959,
+    "outTok": 1853,
+    "cost": 0.042448,
+    "output": {
+      "headline": "Coverage centres on the four watchlist names plus the rupee, FII flows and small caps, with little headline detail",
+      "mood": "quiet",
+      "themes": [
+        {
+          "title": "Rupee in focus",
+          "summary": "Repeated market updates flag the rupee as a topic of attention. Items give only headlines, with no figures or direction.",
+          "item_ids": [
+            5,
+            12,
+            19,
+            26,
+            33,
+            40,
+            47,
+            54,
+            61,
+            68
+          ]
+        },
+        {
+          "title": "FII flows in focus",
+          "summary": "Several updates single out foreign institutional investor flows as a theme. No flow figures or direction are given in the items.",
+          "item_ids": [
+            6,
+            13,
+            20,
+            27,
+            34,
+            41,
+            48,
+            55,
+            62,
+            69
+          ]
+        },
+        {
+          "title": "Small caps in focus",
+          "summary": "Multiple updates mention small-cap stocks as a topic of coverage, without detail on moves or reasons.",
+          "item_ids": [
+            7,
+            14,
+            21,
+            28,
+            35,
+            42,
+            49,
+            56,
+            63,
+            70
+          ]
+        },
+        {
+          "title": "Banks: private and PSU",
+          "summary": "HDFC Bank (private banks) and State Bank of India (PSU banks) appear repeatedly as banking stocks in focus. Items carry no specifics.",
+          "item_ids": [
+            3,
+            4,
+            10,
+            11,
+            17,
+            18,
+            24,
+            25,
+            31,
+            32
+          ]
+        },
+        {
+          "title": "Reliance and Infosys sector moves",
+          "summary": "Reliance is covered alongside crude oil moves and Infosys alongside IT services moves. The items give no figures.",
+          "item_ids": [
+            1,
+            2,
+            8,
+            9,
+            15,
+            16,
+            22,
+            23
+          ]
+        }
+      ],
+      "watchlist": [
+        {
+          "symbol": "RELIANCE",
+          "tone": "neutral",
+          "note": "Repeatedly in focus alongside crude oil moves; headlines carry no detail on direction.",
+          "item_ids": [
+            1,
+            8,
+            15,
+            22,
+            64
+          ]
+        },
+        {
+          "symbol": "INFY",
+          "tone": "neutral",
+          "note": "Repeatedly in focus alongside IT services moves; no specifics given.",
+          "item_ids": [
+            2,
+            9,
+            16,
+            23,
+            65
+          ]
+        },
+        {
+          "symbol": "HDFCBANK",
+          "tone": "neutral",
+          "note": "Repeatedly in focus alongside private banks moves; no specifics given.",
+          "item_ids": [
+            3,
+            10,
+            17,
+            24,
+            66
+          ]
+        },
+        {
+          "symbol": "SBIN",
+          "tone": "neutral",
+          "note": "Repeatedly in focus alongside PSU banks moves; no specifics given.",
+          "item_ids": [
+            4,
+            11,
+            18,
+            25,
+            67
+          ]
+        }
+      ],
+      "must_read": [
+        {
+          "item_id": 1,
+          "why": "Latest Reliance coverage tied to crude oil moves"
+        },
+        {
+          "item_id": 2,
+          "why": "Latest Infosys coverage tied to IT services moves"
+        },
+        {
+          "item_id": 3,
+          "why": "Latest HDFC Bank coverage on private banks"
+        },
+        {
+          "item_id": 4,
+          "why": "Latest SBI coverage on PSU banks"
         },
         {
           "item_id": 6,
-          "why": "Recent note on FII flows, a cross-market theme"
+          "why": "FII flows update, among the freshest macro items"
         }
       ]
     }
@@ -1117,27 +1309,20 @@
     ],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1869.3999999761581,
-    "ms": 4651.699999928474,
-    "inTok": 4487,
-    "outTok": 595,
-    "cost": 0.0007462,
+    "ttftMs": 858.8000000715256,
+    "ms": 4807.600000023842,
+    "inTok": 4490,
+    "outTok": 865,
+    "cost": 0.0008815,
     "output": {
-      "headline": "Light coverage: LT wins a large metro project order; market holiday notice and flat weekly wrap also appear.",
+      "headline": "L&T wins a metro project order; other coverage notes a market holiday and a weekly Nifty wrap",
       "mood": "mixed",
       "themes": [
         {
-          "title": "LT metro order win",
-          "summary": "Sample Wire reports Larsen & Toubro won a large order for a metro project.",
+          "title": "L&T order win and market updates",
+          "summary": "Sample Wire reports Larsen & Toubro won a large metro project order and notes a market holiday tomorrow. A YouTube weekly wrap says Nifty was flat for the week.",
           "item_ids": [
             1,
-            3
-          ]
-        },
-        {
-          "title": "Market holiday and weekly wrap",
-          "summary": "One item notes markets are closed for a holiday tomorrow, and a YouTube weekly wrap says Nifty was flat for the week.",
-          "item_ids": [
             2,
             3
           ]
@@ -1156,7 +1341,7 @@
       "must_read": [
         {
           "item_id": 1,
-          "why": "Only LT-specific item; reports a large metro project order win."
+          "why": "Reports a large metro project order win for Larsen & Toubro."
         }
       ]
     }
@@ -1174,18 +1359,18 @@
     "firstErrors": [],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1552.2999999523163,
-    "ms": 3213.1999999284744,
+    "ttftMs": 1152,
+    "ms": 2760.5,
     "inTok": 2067,
-    "outTok": 295,
-    "cost": 0.007084,
+    "outTok": 277,
+    "cost": 0.006904,
     "output": {
-      "headline": "L&T wins a large metro project order; markets to close for a holiday tomorrow after a flat Nifty week",
+      "headline": "L&T wins a large metro order; markets shut for a holiday tomorrow after a flat Nifty week",
       "mood": "mixed",
       "themes": [
         {
-          "title": "Market calendar and weekly performance",
-          "summary": "One item flags a market holiday tomorrow, while a weekly wrap says the Nifty ended flat for the week.",
+          "title": "Flat week and holiday closure",
+          "summary": "A weekly wrap describes the Nifty as flat for the week, and a separate item notes markets will be closed tomorrow for a holiday.",
           "item_ids": [
             2,
             3
@@ -1196,7 +1381,7 @@
         {
           "symbol": "LT",
           "tone": "positive",
-          "note": "Larsen & Toubro reportedly won a large order for a metro project.",
+          "note": "Larsen & Toubro reported to have won a large order for a metro project.",
           "item_ids": [
             1
           ]
@@ -1205,15 +1390,11 @@
       "must_read": [
         {
           "item_id": 1,
-          "why": "Reports a large metro project order win for watchlist company L&T."
+          "why": "Only item covering the watchlist stock L&T, reporting a large metro order win."
         },
         {
           "item_id": 2,
-          "why": "Notes markets are closed tomorrow for a holiday."
-        },
-        {
-          "item_id": 3,
-          "why": "Weekly wrap noting the Nifty was flat for the week."
+          "why": "Notes the market holiday tomorrow, relevant for trading plans."
         }
       ]
     }
@@ -1231,18 +1412,18 @@
     "firstErrors": [],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 2131.100000023842,
-    "ms": 5553.5,
+    "ttftMs": 1051.3000000715256,
+    "ms": 4516.700000047684,
     "inTok": 2921,
-    "outTok": 1066,
-    "cost": 0.0008251,
+    "outTok": 1065,
+    "cost": 0.0008246,
     "output": {
-      "headline": "IT stocks lead Nifty higher; Infosys and TCS deal news, HDFC Bank and Airtel updates",
+      "headline": "IT stocks lead Nifty higher; Infosys and TCS deal news in focus, banks flat",
       "mood": "positive",
       "themes": [
         {
-          "title": "IT stocks rally",
-          "summary": "Nifty IT led gains as Infosys and TCS rose, with a social post calling it the index's best day in a month.",
+          "title": "IT sector rally",
+          "summary": "Nifty IT led gains as Infosys and TCS rose, with commentary calling it the index's best day in a month.",
           "item_ids": [
             1,
             3,
@@ -1251,29 +1432,28 @@
           ]
         },
         {
-          "title": "Large contract wins",
-          "summary": "Infosys reported a large European deal and TCS signed a multi-year contract with a UK insurer.",
+          "title": "Infosys and TCS contract wins",
+          "summary": "Infosys shares rose after a large European deal win, and TCS signed a multi-year contract with a UK insurer.",
           "item_ids": [
             2,
             4
           ]
         },
         {
-          "title": "Private bank flows",
-          "summary": "HDFC Bank traded flat before a loan growth update, and a Bank Nifty video said private lenders lagged this week.",
+          "title": "Banks flat and lagging",
+          "summary": "HDFC Bank traded flat ahead of a loan growth update, and a commentary piece noted private lenders lagged this week.",
           "item_ids": [
             6,
-            9,
             10
           ]
         },
         {
-          "title": "Macro backdrop",
-          "summary": "Brent crude rose above $88 on supply worries, the rupee held near 84.1, and FIIs were net buyers for a third session.",
+          "title": "Foreign inflows and macro backdrop",
+          "summary": "FIIs were net buyers for a third straight session. Brent crude rose above $88 and the rupee held near 84.1 per dollar.",
           "item_ids": [
+            11,
             7,
-            8,
-            11
+            8
           ]
         }
       ],
@@ -1287,7 +1467,7 @@
         {
           "symbol": "HDFCBANK",
           "tone": "neutral",
-          "note": "Shares traded flat ahead of a loan growth update; NSE filing notes an analysts/institutional investor meet.",
+          "note": "Traded flat ahead of a loan growth update; NSE filing notes an analyst/institutional investor meet.",
           "item_ids": [
             6,
             9
@@ -1296,7 +1476,7 @@
         {
           "symbol": "TCS",
           "tone": "positive",
-          "note": "Signed a multi-year contract with a UK insurer; shares were among IT leaders in the rally.",
+          "note": "Signed a multi-year contract with a UK insurer; cited among leaders in the IT rally.",
           "item_ids": [
             4,
             5
@@ -1305,7 +1485,7 @@
         {
           "symbol": "INFY",
           "tone": "positive",
-          "note": "Shares rose 3% after a large deal win in Europe; included among IT leaders in the rally.",
+          "note": "Shares rose 3% after a large deal win in Europe; cited among leaders in the IT rally.",
           "item_ids": [
             2,
             5
@@ -1314,7 +1494,7 @@
         {
           "symbol": "ICICIBANK",
           "tone": "positive",
-          "note": "Shares hit a record high, per a news report.",
+          "note": "Shares hit a record high, per one news item.",
           "item_ids": [
             14
           ]
@@ -1346,7 +1526,7 @@
         {
           "symbol": "BHARTIARTL",
           "tone": "positive",
-          "note": "Added 3 million subscribers in November, according to a news report.",
+          "note": "Added 3 million subscribers in November, per one news item.",
           "item_ids": [
             13
           ]
@@ -1355,23 +1535,23 @@
       "must_read": [
         {
           "item_id": 2,
-          "why": "Infosys shares rose 3% on a large European deal win."
+          "why": "Details of the Infosys European deal win and share move."
         },
         {
           "item_id": 4,
           "why": "TCS multi-year contract with a UK insurer."
         },
         {
-          "item_id": 14,
-          "why": "ICICI Bank shares hit a record high."
-        },
-        {
           "item_id": 10,
-          "why": "Explains why private lenders lagged Bank Nifty this week."
+          "why": "Explains why private lenders lagged this week."
         },
         {
-          "item_id": 13,
-          "why": "Bharti Airtel added 3 million subscribers in November."
+          "item_id": 11,
+          "why": "Provisional FII flow data for the session."
+        },
+        {
+          "item_id": 9,
+          "why": "Official NSE filing on the HDFC Bank investor meet."
         }
       ]
     }
@@ -1389,47 +1569,47 @@
     "firstErrors": [],
     "lastErrors": [],
     "failedChecks": [],
-    "ttftMs": 1579.1999999284744,
-    "ms": 7294.399999976158,
+    "ttftMs": 1041,
+    "ms": 6936.600000023842,
     "inTok": 2921,
-    "outTok": 1079,
-    "cost": 0.016632,
+    "outTok": 1096,
+    "cost": 0.016802,
     "output": {
-      "headline": "IT stocks lead Nifty and Sensex higher; Infosys and TCS gain on deal wins while private banks lag",
+      "headline": "Nifty edges up 0.4% as IT stocks rally on Infosys and TCS news; banks mostly flat, crude and FII flows in focus",
       "mood": "positive",
       "themes": [
         {
-          "title": "IT rally lifts benchmarks",
-          "summary": "Nifty rose 0.4% and Sensex gained 300 points as IT led. Nifty IT was up 2.1%, its best day in a month, with Infosys and TCS leading; banks were flat.",
+          "title": "IT-led market rally",
+          "summary": "Nifty rose 0.4% and Sensex gained 300 points, led by IT stocks. Nifty IT was up 2.1%, its best day in a month, with Infosys and TCS leading.",
           "item_ids": [
             1,
             3,
             5,
-            12
+            12,
+            2,
+            4
           ]
         },
         {
           "title": "Large IT deal wins",
-          "summary": "Infosys rose 3% after a large European deal win, and TCS signed a multi-year contract with a UK insurer.",
+          "summary": "Infosys shares rose 3% after a large European deal win, and TCS signed a multi-year contract with a UK insurer.",
           "item_ids": [
             2,
-            4,
-            5
+            4
           ]
         },
         {
-          "title": "Banks mixed, private lenders lag",
-          "summary": "Banks were flat on the day and private lenders lagged this week. HDFC Bank was flat ahead of a loan growth update, while ICICI Bank hit a record high.",
+          "title": "Banks flat, private lenders lag",
+          "summary": "Banks were flat at the close. A Bank Nifty outlook discusses why private lenders lagged this week, while HDFC Bank traded flat ahead of a loan growth update.",
           "item_ids": [
             3,
             6,
-            10,
-            14
+            10
           ]
         },
         {
-          "title": "Macro backdrop",
-          "summary": "Brent crude rose above $88 on supply worries, the rupee was steady at 84.1 per dollar, and FIIs were net buyers for a third straight session.",
+          "title": "Macro: crude, rupee, FII flows",
+          "summary": "Brent crude rose above $88 on supply worries, the rupee was steady at 84.1, and FIIs were net buyers for a third straight session per provisional data.",
           "item_ids": [
             7,
             8,
@@ -1447,7 +1627,7 @@
         {
           "symbol": "HDFCBANK",
           "tone": "neutral",
-          "note": "Trading flat ahead of a loan growth update; NSE filing on an analyst/investor meet.",
+          "note": "Trading flat ahead of a loan growth update; an analyst/investor meet was filed with NSE.",
           "item_ids": [
             6,
             9
@@ -1456,7 +1636,7 @@
         {
           "symbol": "TCS",
           "tone": "positive",
-          "note": "Signed a multi-year contract with a UK insurer and was among the leaders in the IT rally.",
+          "note": "Signed a multi-year contract with a UK insurer and was among IT leaders in the rally.",
           "item_ids": [
             4,
             5
@@ -1515,7 +1695,7 @@
       "must_read": [
         {
           "item_id": 1,
-          "why": "Core market wrap: Nifty and Sensex gains led by IT."
+          "why": "Market close summary: Nifty and Sensex gains led by IT."
         },
         {
           "item_id": 2,
@@ -1523,11 +1703,11 @@
         },
         {
           "item_id": 5,
-          "why": "Quantifies the IT index move and names the leaders."
+          "why": "Nifty IT's best day in a month, with Infosys and TCS leading."
         },
         {
           "item_id": 14,
-          "why": "ICICI Bank record high stands out as banks were flat."
+          "why": "ICICI Bank shares hit a record high."
         },
         {
           "item_id": 10,

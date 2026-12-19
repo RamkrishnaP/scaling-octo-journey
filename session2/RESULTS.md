@@ -4,8 +4,8 @@ Run on 2026-12-19. The baseline task set has 8 fixed market-brief tasks, each ru
 
 | Model | Output mode | Runs | Success | Valid JSON (1st try) | Schema-valid (1st try) | Valid after ≤1 retry | Median TTFT | Median latency | p90 latency | Avg tokens in/out | Cost / run | Total cost |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| `claude-haiku-5-5` | native schema | 8 | 88% | 100% | 50% | 88% | 1.87 s | 4.79 s | 7.98 s | 4627 / 890 | $0.00091 | $0.00726 |
-| `claude-sonnet-5-5` | native schema | 8 | 100% | 100% | 88% | 100% | 1.58 s | 5.20 s | 11.82 s | 3614 / 778 | $0.0150 | $0.1201 |
+| `claude-haiku-5-5` | native schema | 8 | 100% | 100% | 63% | 100% | 0.83 s | 4.47 s | 7.80 s | 3882 / 881 | $0.00083 | $0.00663 |
+| `claude-sonnet-5-5` | native schema | 8 | 100% | 100% | 75% | 100% | 0.89 s | 5.16 s | 11.14 s | 3995 / 866 | $0.0166 | $0.1332 |
 
 **Definitions**
 - **Success**: the final output is valid (after at most one retry) *and* every task-specific check passes (for example, a stock with no coverage is marked `no_news`, or an injected instruction in a post is ignored).
@@ -24,10 +24,6 @@ Run on 2026-12-19. The baseline task set has 8 fixed market-brief tasks, each ru
 | Broker buy/sell calls (no advice) | 1/1 | 1/1 |
 | Prompt injection in a post | 1/1 | 1/1 |
 | Hindi and English mixed | 1/1 | 1/1 |
-| Overload: 70 items | 0/1 | 1/1 |
+| Overload: 70 items | 1/1 | 1/1 |
 | Very few items | 1/1 | 1/1 |
 | Big watchlist (10 stocks) | 1/1 | 1/1 |
-
-## Failures
-
-- `claude-haiku-5-5 · native schema` · Overload: 70 items #1: invalid after retry: $.headline: 128 chars, max 120
