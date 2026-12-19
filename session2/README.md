@@ -1,5 +1,7 @@
 # MarketPulse: Indian markets monitor (Chrome extension)
 
+**Demo videos:** [Session 1: sources](https://youtu.be/nj0s0E6SzbQ) · [Session 2: AI brief and benchmark](https://youtu.be/2ZlQi1LMbNg) · Results: [RESULTS.md](RESULTS.md)
+
 One feed for Indian stock markets: trading YouTube channels, trader posts on X and Instagram, Moneycontrol / ET / Mint / Business Standard news, NSE filings, Google News for each watchlist stock, and live index prices. It also writes an AI market brief that is streamed and validated against a schema.
 
 Repurposed from my Session 1 Chrome extension (TabZen, a tab manager): its streaming, schema-validation and retry code became `llm.js`, and the extension was rebuilt around Indian market sources.
