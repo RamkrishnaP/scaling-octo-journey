@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MarketPulse</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="top">
+      <div class="brand"><img src="icons/icon32.png" alt=""> MarketPulse</div>
+      <div class="status" id="status"></div>
+      <button class="icon" id="btnRefresh" title="Refresh now">↻</button>
+      <button class="icon" id="btnSettings" title="Settings">⚙</button>
+    </div>
+    <div class="ticker" id="ticker"></div>
+    <nav>
+      <button data-view="feed" class="active">Feed <span class="pill" id="newCount"></span></button>
+      <button data-view="watch">Watchlist</button>
+      <button data-view="brief">✨ AI brief</button>
+    </nav>
+  </header>
+
+  <section id="view-feed" class="view active">
+    <div class="chips" id="chips">
+      <button data-f="all" class="active">All</button>
+      <button data-f="watch">⭐ Watchlist</button>
+      <button data-f="kw">🔑 Keywords</button>
+      <button data-f="youtube">📺 Videos</button>
+      <button data-f="x">𝕏 Posts</button>
+      <button data-f="instagram">📸 Instagram</button>
+      <button data-f="news">📰 News</button>
+      <button data-f="nse">🏛️ NSE</button>
+    </div>
+    <input id="q" type="search" placeholder="Search headlines, videos, posts…" autocomplete="off">
+    <div id="xhint" class="hint" hidden></div>
+    <ul class="list" id="feed"></ul>
+  </section>
+
+  <section id="view-watch" class="view">
+    <form id="addForm" class="addrow">
+      <input id="addSym" placeholder="NSE symbol, e.g. TATASTEEL" autocomplete="off" spellcheck="false">
+      <input id="addName" placeholder="Company name" autocomplete="off">
+      <button class="act">Add</button>
+    </form>
+    <ul class="list" id="watch"></ul>
+  </section>
+
+  <section id="view-brief" class="view">
+    <div class="aibar"><span id="aiModel" class="tagline"></span></div>
+    <button id="briefRun" class="act big">✨ Brief me on the last 24 hours</button>
+    <div id="briefStatus" class="hint"></div>
+    <pre id="briefLive" class="live" hidden></pre>
+    <div id="briefOut"></div>
+  </section>
+
+  <footer>News and prices are informational and may be delayed. Not investment advice.</footer>
+  <div id="toast" class="toast" hidden></div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

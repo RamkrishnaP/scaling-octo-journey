@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MarketPulse benchmark</title>
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+  <main>
+    <h1><img src="icons/icon48.png" alt=""> MarketPulse · AI brief benchmark</h1>
+    <p class="muted">The same 8 fixed market-brief tasks on each model, using exactly the code the popup uses (streaming, schema validation, one retry with the errors). Keys and models come from <a href="options.html" style="color:var(--accent)">settings</a>.</p>
+
+    <section class="card">
+      <h2>What to run</h2>
+      <div id="configs"></div>
+      <div class="row" style="margin-top:10px">
+        <label class="muted">Repetitions per task
+          <select id="reps" style="display:inline-block;width:auto;margin-left:6px">
+            <option selected>1</option><option>2</option><option>3</option>
+          </select>
+        </label>
+        <button id="run" class="primary">Run benchmark</button>
+        <span id="estimate" class="muted"></span>
+        <span id="progress" class="muted"></span>
+      </div>
+      <pre id="live" class="live" hidden></pre>
+    </section>
+
+    <section class="card">
+      <h2>The 8 tasks</h2>
+      <div id="tasks" class="muted" style="font-size:13px"></div>
+    </section>
+
+    <section class="card">
+      <h2>Results</h2>
+      <div id="summary" class="muted">No runs yet.</div>
+    </section>
+
+    <section class="card">
+      <h2>Every run</h2>
+      <table>
+        <thead><tr><th>Model · mode</th><th>Task</th><th>#</th><th>Result</th><th class="num">TTFT</th><th class="num">Total</th><th class="num">Tokens</th><th class="num">Cost</th><th>Notes</th></tr></thead>
+        <tbody id="runs"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Markdown for your repo (RESULTS.md)</h2>
+      <textarea id="md" readonly placeholder="Appears after a run."></textarea>
+      <div class="row" style="margin-top:8px">
+        <button id="copy">Copy</button>
+        <button id="dlmd">Download RESULTS.md</button>
+        <button id="dljson">Download raw JSON</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="bench.js"></script>
+</body>
+</html>

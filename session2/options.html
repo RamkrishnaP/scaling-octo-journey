@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MarketPulse settings</title>
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+  <main>
+    <h1><img src="icons/icon48.png" alt=""> MarketPulse · Settings</h1>
+    <p class="muted">Everything is stored in this browser only (<code>chrome.storage.local</code>). News, filings and videos are fetched from public RSS feeds; prices come from Yahoo Finance and may be delayed. Nothing here is investment advice.</p>
+
+    <section class="card">
+      <h2>Watchlist</h2>
+      <p class="muted">One per line: <code>NSE SYMBOL | Company name | other names, comma separated</code>. Used for tagging, notifications, per-stock Google News and prices.</p>
+      <textarea id="watchlist" class="list" spellcheck="false"></textarea>
+    </section>
+
+    <section class="card">
+      <h2>🔑 Keywords</h2>
+      <p class="muted">Topics to follow across every source, one per line (e.g. <code>NIFTY</code>, <code>CRUDE OIL</code>). Each one gets a Google News search, tags matching stories, and a one-click live search on X and an Instagram hashtag page in the popup. Posts you see on X or Instagram that mention a keyword are kept from any account.</p>
+      <textarea id="keywords" class="list" spellcheck="false" style="min-height:90px"></textarea>
+      <label class="check"><input type="checkbox" id="gnewsKw"> Google News search for each keyword (last 2 days)</label>
+    </section>
+
+    <section class="card">
+      <h2>YouTube channels</h2>
+      <p class="muted">New videos are fetched from each channel's public feed. "Markets only" hides non-market videos from general news channels.</p>
+      <div id="channels"></div>
+      <form id="addCh" class="row" style="margin-top:10px">
+        <input id="chHandle" placeholder="@handle or channel URL" style="flex:1;padding:8px 10px;background:var(--bg);border:1px solid var(--line);border-radius:8px;color:var(--text)" spellcheck="false">
+        <button>Add channel</button>
+        <span id="chStatus" class="muted"></span>
+      </form>
+    </section>
+
+    <section class="card grid2">
+      <div>
+        <h2>𝕏 traders and news accounts</h2>
+        <p class="muted">One handle per line. X has no free API, so posts are collected while you browse x.com; the popup can open a live search of these accounts.</p>
+        <textarea id="xHandles" class="list" spellcheck="false"></textarea>
+        <label class="check"><input type="checkbox" id="xAny"> Also keep market posts from accounts not on this list</label>
+      </div>
+      <div>
+        <h2>📸 Instagram accounts</h2>
+        <p class="muted">One handle per line. Instagram has no free API either: captions are collected from posts and reels you see on instagram.com, and only market-related ones are kept.</p>
+        <textarea id="igHandles" class="list" spellcheck="false"></textarea>
+        <label class="check"><input type="checkbox" id="igAny"> Also keep market posts from accounts not on this list</label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>News feeds and refresh</h2>
+      <div id="feeds"></div>
+      <div class="grid2" style="margin-top:10px">
+        <label class="field">Refresh every
+          <select id="refreshMin">
+            <option value="5">5 minutes</option><option value="10">10 minutes</option><option value="15">15 minutes</option>
+            <option value="30">30 minutes</option><option value="60">1 hour</option>
+          </select>
+        </label>
+        <div>
+          <label class="check"><input type="checkbox" id="gnews"> Google News search for each watchlist stock</label>
+          <label class="check"><input type="checkbox" id="notify"> Notify me when a watchlist stock is mentioned</label>
+        </div>
+      </div>
+      <div class="row">
+        <button id="save" class="primary">Save</button>
+        <button id="refreshNow">Save and refresh now</button>
+        <button id="reset">Restore defaults</button>
+        <span id="saveStatus" class="muted"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>✨ AI brief</h2>
+      <p class="muted">The brief is streamed, must match a JSON schema, and is validated (cited items exist, one entry per watchlist stock, no buy/sell advice). An invalid reply is retried once with the errors.</p>
+      <div class="radio">
+        <label><input type="radio" name="provider" value="anthropic"> Claude (Anthropic)</label>
+        <label><input type="radio" name="provider" value="gemini"> Gemini (Google)</label>
+      </div>
+      <div class="grid2">
+        <div>
+          <label class="field">Claude model <input id="model-anthropic" list="list-anthropic" spellcheck="false"><datalist id="list-anthropic"></datalist></label>
+          <label class="field">Anthropic API key <input id="key-anthropic" type="password" placeholder="sk-ant-…" autocomplete="off" spellcheck="false"></label>
+        </div>
+        <div>
+          <label class="field">Gemini model <input id="model-gemini" list="list-gemini" spellcheck="false"><datalist id="list-gemini"></datalist></label>
+          <label class="field">Gemini API key <input id="key-gemini" type="password" placeholder="AIza…" autocomplete="off" spellcheck="false"></label>
+        </div>
+      </div>
+      <label class="check"><input type="checkbox" id="structured"> Use the provider's native structured output (schema enforced by the API). Off = schema only in the prompt.</label>
+      <div class="row">
+        <button id="saveAi" class="primary">Save AI settings</button>
+        <button id="test">Test connection</button>
+        <span id="aiStatus" class="muted"></span>
+      </div>
+      <pre id="testLive" class="live" hidden></pre>
+    </section>
+
+    <section class="card">
+      <h2>📊 Benchmark</h2>
+      <p class="muted">Runs the AI brief on 8 fixed tasks across models (default: Claude Haiku 5.5 vs Sonnet 5.5, plus Gemini if you added a key). It makes a results table with success, valid-JSON rate, latency and cost, and exports RESULTS.md.</p>
+      <a class="button" href="bench.html" target="_blank">Open benchmark →</a>
+    </section>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
